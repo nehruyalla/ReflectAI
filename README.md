@@ -2,6 +2,8 @@
 
 Reflect is a local-first, privacy-focused journaling platform that combines a "Zen" writing experience with powerful AI analysis. Designed to help users track their mental state, gain insights, and reflect on their personal journey without compromising data privacy.
 
+[Demo video available on Youtube](https://youtu.be/qiecA-oiESQ)
+
 ## Features
 
 *   **Zen Writing Experience**: A distraction-free interface for daily journaling.
